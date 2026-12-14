@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Énigme 2 - Trafic Suspect</title>
+    <link rel="stylesheet" href="./src/css/reseau.css" />
+  </head>
+  <body>
+    <div class="arriere-plan-reseau"></div>
+
+    <div class="terminal">
+      <h1>ÉNIGME #2 — TRAFIC SUSPECT</h1>
+      <p>
+        Un des ordinateurs du laboratoire du Collège Montmorency envoie des
+        données vers le serveur pirate de <strong>V0IDZ</strong>. Toutes les
+        adresses locales du collège commencent par <strong>192.168</strong>.
+      </p>
+
+      <div class="grille-ip">
+        <div class="carte-ip">Poste A : <strong>192.168.1.10</strong></div>
+        <div class="carte-ip">Poste B : <strong>192.168.1.14</strong></div>
+        <div class="carte-ip">Poste C : <strong>185.220.101.5</strong></div>
+        <div class="carte-ip">Poste D : <strong>192.168.1.22</strong></div>
+      </div>
+
+      <p>Quelle adresse IP pirate fait intrusion dans le réseau?</p>
+      <a href="./erreur.html" class="btn">192.168.1.10</a>
+      <a href="./erreur.html" class="btn">192.168.1.14</a>
+      <a href="./cryptage.html" class="btn">185.220.101.5</a>
+      <a href="./erreur.html" class="btn">192.168.1.22</a>
+
+      <details>
+        <summary>Besoin d'un indice?</summary>
+        <p>
+          Compare le début des quatre adresses IP : trois commencent par
+          192.168, une seule provient de l'extérieur.
+        </p>
+      </details>
+    </div>
+  </body>
+</html>

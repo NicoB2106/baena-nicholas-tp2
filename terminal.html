@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Énigme 1 - Console Montmorency</title>
+    <link rel="stylesheet" href="./src/css/terminal.css" />
+  </head>
+  <body>
+    <input type="checkbox" id="postit" class="cache" />
+
+    <div class="arriere-plan-bureau"></div>
+
+    <label
+      for="postit"
+      class="zone-fouille z-postit"
+      title="Examiner le coin de l'écran"
+    ></label>
+
+    <div class="fenetre-inspection f-postit">
+      <div class="contenu-inspection">
+        <h2>NOTE SUR L'ÉCRAN</h2>
+        <p>Le technicien a laissé un post-it collé dans le coin du bureau :</p>
+        <p class="indice-texte">
+          "Identifiant d'urgence :
+          <strong>Commence par le nom du métier</strong>"
+        </p>
+        <label for="postit" class="btn-fermer">Fermer la note</label>
+      </div>
+    </div>
+
+    <div class="terminal-bas">
+      <h1>ÉNIGME #1 — CONSOLE D'ACCÈS</h1>
+      <p>
+        Le terminal d'administration est verrouillé. Fouille le bureau du
+        technicien pour retrouver son identifiant de connexion :
+      </p>
+
+      <div class="choix-reponses">
+        <a href="./erreur.html" class="btn">MOMO-101</a>
+        <a href="./reseau.html" class="btn">TECH-404</a>
+        <a href="./erreur.html" class="btn">ADMIN-00</a>
+      </div>
+
+      <details>
+        <summary>Besoin d'un indice?</summary>
+        <p>
+          Clique sur le petit papier jaune posé sur le bureau, à droite du
+          clavier, pour lire la note laissée par le technicien.
+        </p>
+      </details>
+    </div>
+  </body>
+</html>

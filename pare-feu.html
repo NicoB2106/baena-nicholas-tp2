@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Énigme 5 - Audit du Pare-Feu</title>
+    <link rel="stylesheet" href="./src/css/pare-feu.css" />
+  </head>
+  <body>
+    <input type="checkbox" id="noeud-nord" class="cache" />
+    <input type="checkbox" id="noeud-centre" class="cache" />
+    <input type="checkbox" id="noeud-sud" class="cache" />
+
+    <div class="arriere-plan-parefeu"></div>
+
+    <label
+      for="noeud-nord"
+      class="zone-fouille z-nord"
+      title="Inspecter le nœud Nord"
+    ></label>
+    <label
+      for="noeud-centre"
+      class="zone-fouille z-centre"
+      title="Inspecter le nœud Centre"
+    ></label>
+    <label
+      for="noeud-sud"
+      class="zone-fouille z-sud"
+      title="Inspecter le nœud Sud"
+    ></label>
+
+    <div class="fenetre-inspection f-nord">
+      <div class="contenu-inspection">
+        <h2>RAPPORT DU NŒUD NORD</h2>
+        <p>Fragment d'analyse du trafic :</p>
+        <p class="indice-texte">
+          "Le port ouvert par V0IDZ est un <strong>nombre pair</strong> compris
+          entre <strong>8000 et 8090</strong>."
+        </p>
+        <label for="noeud-nord" class="btn-fermer">Fermer le rapport</label>
+      </div>
+    </div>
+
+    <div class="fenetre-inspection f-centre">
+      <div class="contenu-inspection">
+        <h2>RAPPORT DU NŒUD CENTRE</h2>
+        <p>Vérification de la clé de contrôle :</p>
+        <p class="indice-texte">
+          "L'addition des <strong>4 chiffres</strong> du numéro de port donne
+          exactement <strong>18</strong>."
+        </p>
+        <label for="noeud-centre" class="btn-fermer">Fermer le rapport</label>
+      </div>
+    </div>
+
+    <div class="fenetre-inspection f-sud">
+      <div class="contenu-inspection">
+        <h2>RAPPORT DU NŒUD SUD</h2>
+        <p>Signature de sortie détectée :</p>
+        <p class="indice-texte">
+          "Le port ne se termine pas par <strong>0</strong>, et son
+          <strong>3e chiffre est plus grand que son 4e chiffre</strong>."
+        </p>
+        <label for="noeud-sud" class="btn-fermer">Fermer le rapport</label>
+      </div>
+    </div>
+
+    <div class="terminal-bas">
+      <h1>ÉNIGME #5 — AUDIT DU PARE-FEU</h1>
+      <p>
+        Trois relais pirates masquent le port de sortie de
+        <strong>V0IDZ</strong>. Clique sur les
+        <strong>3 zones actives de la carte</strong> pour réunir les indices et
+        identifier le bon port :
+      </p>
+
+      <div>
+        <a href="./erreur.html" class="btn">8080</a>
+        <a href="./erreur.html" class="btn">8046</a>
+        <a href="./desamorcage.html" class="btn">8082</a>
+        <a href="./erreur.html" class="btn">8091</a>
+      </div>
+
+      <details>
+        <summary>Besoin d'un indice?</summary>
+        <p>
+          Inspecte les 3 points sur la carte : cherche un nombre pair entre 8000
+          et 8090 dont la somme des chiffres vaut 18 (ex. 8 + 0 + 8 + 2 = 18) et
+          dont le 3e chiffre bat le 4e.
+        </p>
+      </details>
+    </div>
+  </body>
+</html>

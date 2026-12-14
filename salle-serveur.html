@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Énigme 4 - Surtension Binaire</title>
+    <link rel="stylesheet" href="./src/css/salle-serveur.css" />
+  </head>
+  <body>
+    <input type="checkbox" id="b8" class="cache" />
+    <input type="checkbox" id="b4" class="cache" />
+    <input type="checkbox" id="b2" class="cache" />
+    <input type="checkbox" id="b1" class="cache" />
+
+    <div class="arriere-plan-serveur"></div>
+
+    <div class="panneau-disjoncteurs">
+      <label for="b8" class="btn-disjoncteur d-8" title="Disjoncteur valeur 8"
+        >8</label
+      >
+      <label for="b4" class="btn-disjoncteur d-4" title="Disjoncteur valeur 4"
+        >4</label
+      >
+      <label for="b2" class="btn-disjoncteur d-2" title="Disjoncteur valeur 2"
+        >2</label
+      >
+      <label for="b1" class="btn-disjoncteur d-1" title="Disjoncteur valeur 1"
+        >1</label
+      >
+    </div>
+
+    <div class="terminal-bas">
+      <h1>ÉNIGME #4 — SURTENSION BINAIRE</h1>
+      <p>
+        Le processeur du Collège Montmorency surchauffe ! Active uniquement les
+        disjoncteurs nécessaires pour former la somme <strong>10</strong> (code
+        binaire <strong>1010</strong>) :
+      </p>
+
+      <div class="voyants">
+        <span class="led l8">8</span>
+        <span class="led l4">4</span>
+        <span class="led l2">2</span>
+        <span class="led l1">1</span>
+      </div>
+
+      <div class="suite-binaire">
+        <p>REFROIDISSEMENT ACTIVÉ (8 + 2 = 10) !</p>
+        <a href="./pare-feu.html" class="btn">Accéder au pare-feu</a>
+      </div>
+
+      <details>
+        <summary>Besoin d'un indice?</summary>
+        <p>
+          Clique sur les disjoncteurs 8 et 2 uniquement (laisse 4 et 1 éteints)
+          pour obtenir 8 + 2 = 10.
+        </p>
+      </details>
+    </div>
+  </body>
+</html>

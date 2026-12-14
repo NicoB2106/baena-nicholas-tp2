@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Énigme 3 - Synchronisation de Fréquence V0IDZ</title>
+    <link rel="stylesheet" href="./src/css/cryptage.css" />
+  </head>
+  <body>
+    <input type="checkbox" id="freq1" class="cache" />
+    <input type="checkbox" id="freq2" class="cache" />
+    <input type="checkbox" id="freq3" class="cache" />
+
+    <div class="arriere-plan-cryptage"></div>
+
+    <div class="terminal">
+      <h1>ÉNIGME #3 — BROUILLAGE DE FRÉQUENCE</h1>
+      <p>
+        Le virus <strong>V0IDZ</strong> perturbe la liaison radio du Collège
+        Montmorency. Active les <strong>3 canaux</strong> pour aligner le signal
+        :
+      </p>
+
+      <div class="canaux-frequence">
+        <label for="freq1" class="btn-canal">Canal A : 110 MHz</label>
+        <label for="freq2" class="btn-canal">Canal B : 220 MHz</label>
+        <label for="freq3" class="btn-canal">Canal C : 440 MHz</label>
+      </div>
+
+      <div class="voyants">
+        <span class="led f1">110 MHz</span>
+        <span class="led f2">220 MHz</span>
+        <span class="led f3">440 MHz</span>
+      </div>
+
+      <div class="code-deverrouille">
+        <p>SIGNAL STABILISÉ! Chaque fréquence double la précédente.</p>
+        <p>
+          Quelle est la <strong>prochaine fréquence</strong> pour déverrouiller
+          la couche 4?
+        </p>
+
+        <a href="./erreur.html" class="btn">660</a>
+        <a href="./salle-serveur.html" class="btn">880</a>
+        <a href="./erreur.html" class="btn">550</a>
+        <a href="./erreur.html" class="btn">920</a>
+      </div>
+
+      <details>
+        <summary>Besoin d'un indice?</summary>
+        <p>
+          Clique d'abord sur les 3 boutons de fréquence (110, 220 et 440 MHz)
+          pour faire apparaître les choix. Ensuite, multiplie 440 par 2.
+        </p>
+      </details>
+    </div>
+  </body>
+</html>
