@@ -1,0 +1,134 @@
+@import url("https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&display=swap");
+
+body {
+  background-color: #0a0812;
+  color: #f3e8ff;
+  font-family: "Courier New", monospace;
+  margin: 0;
+}
+.cache {
+  display: none;
+}
+h1,
+h2,
+.btn,
+.btn-fermer,
+summary {
+  font-family: "Silkscreen", monospace;
+}
+.arriere-plan-bureau {
+  width: 78%;
+  max-width: 960px;
+  height: 52vh;
+  margin: 24px auto 0 auto;
+  border: 2px solid #a855f7;
+  background-image: url("../../assets/img/bureau-tech.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.terminal-bas {
+  background-color: #151126;
+  border: 2px solid #a855f7;
+  padding: 18px 26px;
+  position: fixed;
+  bottom: 18px;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  max-width: 720px;
+  width: 90%;
+  text-align: center;
+}
+h1 {
+  color: #c084fc;
+  border-bottom: 1px solid #3b2d5e;
+  padding-bottom: 10px;
+  margin-top: 0;
+  font-size: 1.35em;
+}
+.terminal-bas h1 {
+  font-size: 1.15em;
+  margin-bottom: 8px;
+}
+h2 {
+  color: #38bdf8;
+  margin-top: 0;
+  font-size: 1.15em;
+}
+p {
+  line-height: 1.5;
+  margin: 8px 0;
+}
+.btn {
+  display: inline-block;
+  background-color: #1e1633;
+  color: #c084fc;
+  border: 2px solid #a855f7;
+  padding: 16px 30px;
+  margin: 8px;
+  text-decoration: none;
+  font-size: 1.1em;
+}
+.btn:hover {
+  background-color: #a855f7;
+  color: #0a0812;
+}
+.btn-fermer {
+  display: inline-block;
+  background-color: #1e1633;
+  color: #ec4899;
+  border: 2px solid #ec4899;
+  padding: 12px 22px;
+  margin-top: 12px;
+}
+.btn-fermer:hover {
+  background-color: #ec4899;
+  color: #ffffff;
+}
+details {
+  margin-top: 12px;
+  background-color: #0f0b1d;
+  border: 1px solid #3b2d5e;
+  padding: 10px 14px;
+  text-align: left;
+}
+summary {
+  color: #38bdf8;
+}
+.zone-fouille {
+  position: absolute;
+}
+.z-postit {
+  top: 38vh;
+  left: 57vw;
+  width: 2vw;
+  height: 4vh;
+  cursor: pointer;
+}
+.fenetre-inspection {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(10, 8, 18, 0.84);
+  z-index: 10;
+}
+#postit:checked ~ .f-postit {
+  display: block;
+}
+.contenu-inspection {
+  background-color: #151126;
+  border: 2px solid #38bdf8;
+  padding: 25px;
+  max-width: 450px;
+  width: 85%;
+  margin: 140px auto;
+  text-align: center;
+}
+.indice-texte {
+  background-color: #0a0812;
+  padding: 14px;
+  color: #c084fc;
+}
